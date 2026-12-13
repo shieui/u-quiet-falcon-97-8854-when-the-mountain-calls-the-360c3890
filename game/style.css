@@ -1,0 +1,58 @@
+/* style.css — high-contrast terminal look, sized so the map, quest, clue,
+   gear and encounter choices stay readable when a screenshot is shrunk. */
+* { box-sizing: border-box; }
+body {
+  margin: 0; background: #0d1420; color: #e8eef7;
+  font-family: ui-monospace, "DejaVu Sans Mono", Menlo, Consolas, monospace;
+}
+header { padding: 7px 18px 2px; display: flex; align-items: baseline; gap: 22px; flex-wrap: wrap; }
+h1 { margin: 0; font-size: 26px; letter-spacing: 1px; color: #ffd166; }
+h1 span { font-size: 19px; color: #9fb6d8; }
+#banner { font-size: 16px; font-weight: bold; color: #8be9c9; }
+main { display: flex; gap: 16px; padding: 4px 18px; align-items: flex-start; }
+#map {
+  margin: 0; padding: 12px 14px; background: #101b2c; border: 2px solid #35507a;
+  border-radius: 8px; font-size: 17px; line-height: 1.08; letter-spacing: 1px;
+  flex: none;
+}
+#map .rock { color: #4a5f82; } #map .path { color: #7d8fae; }
+#map .ledge { color: #d9c27a; } #map .gate { color: #ff9f68; font-weight: bold; }
+#map .ice { color: #9be7ff; font-weight: bold; } #map .dark { color: #b49be0; font-weight: bold; }
+#map .bramble { color: #7ee08a; font-weight: bold; } #map .snow { color: #ffffff; font-weight: bold; }
+#map .pine { color: #c98f4e; font-weight: bold; } #map .exit { color: #8be9c9; font-weight: bold; }
+#map .you { color: #0d1420; background: #ffd166; font-weight: bold; }
+#map .foe { color: #ff7b7b; font-weight: bold; }
+#map .foe-lunge { color: #ffffff; background: #c22f2f; font-weight: bold; }
+#map .beast { color: #ffffff; background: #7a1fa2; font-weight: bold; }
+#map .gear { color: #ffd166; font-weight: bold; }
+#map .quest { color: #0d1420; background: #8be9c9; font-weight: bold; }
+#map .pickup { color: #a7e8a0; }
+#panel {
+  flex: 1; min-width: 380px; background: #101b2c; border: 2px solid #35507a;
+  border-radius: 8px; padding: 8px 14px 10px; font-size: 15.5px; line-height: 1.27;
+}
+#panel h2 { margin: 8px 0 3px; font-size: 18px; color: #ffd166; }
+#panel h2.alert { color: #ff9b9b; }
+#panel .art { margin: 0; font-size: 13.5px; line-height: 1.15; color: #9fb6d8; }
+#panel .seed { margin-top: 6px; font-size: 17px; }
+#panel .region { font-size: 20px; font-weight: bold; color: #8be9c9; }
+#panel .vitals { font-size: 17px; }
+#panel .clue { background: #1a2c47; border-left: 5px solid #ffd166; padding: 6px 10px; margin-top: 6px; }
+#panel .gear.have { color: #c9f2d8; } #panel .gear.lack { color: #93a7c4; }
+#panel .intent { color: #ffb3b3; font-weight: bold; }
+#panel .choice { margin: 3px 0; } #panel .choice b { color: #ffd166; }
+#panel .dim { color: #93a7c4; }
+#panel .outcome {
+  margin-top: 10px; background: #14352a; border: 2px solid #8be9c9;
+  padding: 10px 12px; font-size: 18px;
+}
+#panel .controls { margin-top: 10px; color: #9fb6d8; font-size: 14.5px; }
+footer { padding: 1px 18px 6px; font-size: 13.5px; line-height: 1.3; }
+#legend { color: #c7d5ea; } #legend span { margin-right: 12px; white-space: nowrap; }
+#legend b { color: #ffd166; }
+#log { margin-top: 3px; color: #ffe9b0; }
+#credits { margin-top: 2px; color: #8fa6c6; font-size: 14px; }
+
+#map .region-num { color: #5f7fa8; font-weight: bold; }
+
+#panel .gear-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 2px 10px; font-size: 14px; }

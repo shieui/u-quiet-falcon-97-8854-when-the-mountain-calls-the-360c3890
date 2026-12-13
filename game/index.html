@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>When the Mountain Calls — The ASCII Roguelike</title>
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<header>
+  <h1>WHEN THE MOUNTAIN CALLS <span>— the ASCII roguelike</span></h1>
+  <div id="banner"></div>
+</header>
+<main>
+  <pre id="map" aria-label="ASCII map of the nine-region mountain pass"></pre>
+  <aside id="panel"></aside>
+</main>
+<footer>
+  <div id="legend"></div>
+  <div id="controls">Move: arrows / WASD / HJKL &nbsp; [1-5] encounter choice &nbsp; [E] use shrine &nbsp; [.] wait &nbsp; [R] retry seed &nbsp; [N] new seed &nbsp; Seed in URL: ?seed=YOUR-SEED</div>
+  <div id="log" role="status" aria-live="polite"></div>
+  <div id="credits"></div>
+</footer>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
